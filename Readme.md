@@ -1,4 +1,3 @@
-```md
 # NovaGen Labs Health Risk Prediction
 
 ## Overview
@@ -29,15 +28,15 @@ Since the dataset was already largely **preprocessed and encoded**, this project
 ## Model Performance
 
 | Model | Training Accuracy (%) | Testing Accuracy (%) | Remarks |
-|-------|----------------------:|---------------------:|---------|
+|:------|----------------------:|---------------------:|:--------|
 | Logistic Regression | 81.51 | 82.25 | Good generalization |
 | Naive Bayes | 81.14 | 82.09 | Good generalization |
-| K-Nearest Neighbors (Default) | 93.46 | 85.64 | Slight overfitting |
-| KNN (After GridSearchCV) | 91.97 | 88.48 | Reduced overfitting by tuning `n_neighbors` |
+| KNN (Default) | 93.46 | 85.64 | Slight overfitting |
+| KNN (After GridSearchCV) | 91.97 | 88.48 | Reduced overfitting after tuning `n_neighbors` |
 | Decision Tree (Default) | 100.00 | 88.69 | Severe overfitting |
 | Decision Tree (Pre-Pruning) | 92.77 | 89.84 | Reduced overfitting |
 | Decision Tree (Post-Pruning) | 94.58 | 92.14 | Best Decision Tree performance |
-| Support Vector Classifier (SVC) | 95.05 | 93.35 | Best overall model with excellent generalization |
+| Support Vector Classifier (SVC) | 95.05 | 93.35 | Best overall performance |
 
 ## Evaluation Metrics
 
@@ -68,4 +67,3 @@ The primary goal of this repository is to demonstrate the implementation, tuning
 ## License
 
 This project is intended for educational and portfolio purposes.
-```
